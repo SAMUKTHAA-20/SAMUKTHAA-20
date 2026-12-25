@@ -1,16 +1,98 @@
-## Hi there 👋
+<div align="center">
 
-<!--
-**SAMUKTHAA-20/SAMUKTHAA-20** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0F172A,50:0891B2,100:7C3AED&height=200&section=header&text=SAMUKTHAA%20V.&fontSize=50&fontColor=ffffff&desc=Aspiring%20Software%20Engineer%20%7C%20AI%20%26%20ML%20Student&descSize=18"/>
 
-Here are some ideas to get you started:
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&duration=3000&pause=1000&color=22D3EE&center=true&vCenter=true&width=650&lines=Building+Intelligent+Applications;Exploring+AI+%26+Machine+Learning;Full+Stack+Development;Learning+%7C+Building+%7C+Innovating"/>
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+</div>
+
+---
+
+## 👩‍💻 About Me
+
+I am a third-year AI & ML student at Kongu Engineering College, aspiring to become a Software Engineer. I enjoy building intelligent applications that solve real-world problems.
+
+- 🎓 B.Tech – Artificial Intelligence and Machine Learning
+- 📊 CGPA: 8.40
+- ☁️ Exploring AWS Cloud Computing
+- 🌱 Improving my Java, SQL and DSA skills
+- 💻 Interested in Full Stack Development
+
+---
+
+## 🛠️ Tech Stack
+
+<div align="center">
+
+### Programming Languages
+<img src="https://skillicons.dev/icons?i=java,python,c,js,ts&theme=dark"/>
+
+### Web Development
+<img src="https://skillicons.dev/icons?i=html,css,react,nextjs,tailwind,nodejs,express&theme=dark"/>
+
+### Database & Tools
+<img src="https://skillicons.dev/icons?i=mongodb,mysql,git,github,vscode,aws&theme=dark"/>
+
+### AI & ML
+<img src="https://skillicons.dev/icons?i=tensorflow,pytorch,opencv,sklearn&theme=dark"/>
+
+</div>
+
+---
+
+## 🚀 Featured Projects
+
+| Project | Description |
+|---|---|
+| 🌱 **Plant Care AI** | Plant disease detection and crop advisory. |
+| ❤️ **Health Monitoring System** | AI-powered health monitoring and advisory assistant. |
+| 📄 **AI Resume Analyzer** | ATS scoring, resume analysis and career recommendations. |
+| ♻️ **Smart Waste Management** | Real-time waste monitoring and management. |
+
+---
+
+## 🏆 Achievements & Certifications
+
+- 🥇 24-Hour Hackathon Winner – Plant Care AI
+- 🏆 Ideathon Winner
+- 🚀 Techno Fest Participant
+- ☁️ AWS Cloud Computing
+- 🤖 HCL Deep Learning
+- 🐍 Infosys Python Certifications
+- 📜 MathWorks Simulink Onramp
+
+---
+
+## 📊 GitHub Analytics
+
+<div align="center">
+
+<img width="49%" src="https://github-readme-stats.vercel.app/api?username=SAMUKTHAA-20&show_icons=true&theme=tokyonight"/>
+
+<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=SAMUKTHAA-20&layout=compact&theme=tokyonight"/>
+
+<img width="70%" src="https://streak-stats.demolab.com?user=SAMUKTHAA-20&theme=tokyonight"/>
+
+</div>
+
+---
+
+## 🌐 Connect With Me
+
+<div align="center">
+
+<a href="https://www.linkedin.com/in/samukthaa-v">
+<img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/>
+</a>
+
+<a href="https://github.com/SAMUKTHAA-20">
+<img src="https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github&logoColor=white"/>
+</a>
+
+---
+
+### 💡 Learn • Build • Innovate • Repeat
+
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0F172A,50:0891B2,100:7C3AED&height=100&section=footer"/>
+
+</div>
