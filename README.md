@@ -53,13 +53,13 @@ I am a third-year AI & ML student at Kongu Engineering College, aspiring to beco
 
 ## 🏆 Achievements & Certifications
 
-- 🥇 24-Hour Hackathon Winner – Plant Care AI
+- 🥇 24-Hour Hackathon Runner – Plant Care AI
 - 🏆 Ideathon Winner
 - 🚀 Techno Fest Participant
 - ☁️ AWS Cloud Computing
 - 🤖 HCL Deep Learning
 - 🐍 Infosys Python Certifications
-- 📜 MathWorks Simulink Onramp
+- 📜 AWS Certified Solutions Architect – Associate
 
 ---
 
@@ -89,9 +89,19 @@ I am a third-year AI & ML student at Kongu Engineering College, aspiring to beco
 <img src="https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github&logoColor=white"/>
 </a>
 
+<a href="https://leetcode.com/progress/">
+<img src="https://img.shields.io/badge/LeetCode-Practice-FFA116?style=for-the-badge&logo=leetcode&logoColor=black"/>
+</a>
+
+<a href="https://portfolio-zblr-98t6m2krn-samukthaa.vercel.app/">
+<img src="https://img.shields.io/badge/My_Portfolio-Visit-7C3AED?style=for-the-badge&logo=vercel&logoColor=white"/>
+</a>
+
 ---
 
 ### 💡 Learn • Build • Innovate • Repeat
+
+**Thanks for visiting my profile!**
 
 <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0F172A,50:0891B2,100:7C3AED&height=100&section=footer"/>
 
