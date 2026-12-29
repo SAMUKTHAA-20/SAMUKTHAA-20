@@ -1,8 +1,6 @@
 <div align="center">
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&amp;color=0:0F172A,50:0891B2,100:7C3AED&amp;height=200&amp;section=header&amp;text=SAMUKTHAA%20V.&amp;fontSize=50&amp;fontColor=ffffff&amp;desc=Aspiring%20Software%20Engineer%20%7C%20AI%20%26%20ML%20Student&amp;descSize=18"/>
-
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&amp;size=22&amp;duration=3000&amp;pause=1000&amp;color=22D3EE&amp;center=true&amp;vCenter=true&amp;width=650&amp;lines=Building+Intelligent+Applications;Exploring+AI+%26+Machine+Learning;Full+Stack+Development;Learning+%7C+Building+%7C+Innovating"/>
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0F172A,50:0891B2,100:7C3AED&height=200&section=header&text=SAMUKTHAA%20V.&fontSize=50&fontColor=ffffff" />
 
 </div>
 
