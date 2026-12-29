@@ -106,3 +106,4 @@ I am a third-year AI & ML student at Kongu Engineering College, aspiring to beco
 <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0F172A,50:0891B2,100:7C3AED&height=100&section=footer"/>
 
 </div>
+
