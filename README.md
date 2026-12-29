@@ -1,6 +1,8 @@
 <div align="center">
 
 <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0F172A,50:0891B2,100:7C3AED&height=200&section=header&text=SAMUKTHAA%20V.&fontSize=50&fontColor=ffffff" />
+<h3 align="center">Aspiring Software Engineer</h3>
+<p align="center">Building Intelligent Applications</p>
 
 </div>
 
